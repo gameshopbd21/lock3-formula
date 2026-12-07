@@ -1,3 +1,10 @@
+[![make.fun](https://make.fun/badge/u-keen-pika-30-best-ai-video-formula-for-animation-cb9bf804.svg)](https://make.fun/bounty/u-keen-pika-30-best-ai-video-formula-for-animation-cb9bf804)
+[![rank](https://make.fun/badge/u-keen-pika-30-best-ai-video-formula-for-animation-cb9bf804/gameshopbd21/lock3-formula/rank.svg)](https://make.fun/bounty/u-keen-pika-30-best-ai-video-formula-for-animation-cb9bf804)
+[![reward](https://make.fun/badge/u-keen-pika-30-best-ai-video-formula-for-animation-cb9bf804/gameshopbd21/lock3-formula/reward.svg)](https://make.fun/bounty/u-keen-pika-30-best-ai-video-formula-for-animation-cb9bf804)
+
+Entry for [Best AI Video Formula for Animation](https://make.fun/bounty/u-keen-pika-30-best-ai-video-formula-for-animation-cb9bf804) on [make.fun](https://make.fun).
+
+
 # Lock-3 Formula — Milo and the Rain Lantern
 
 Entry for the make.fun bounty "Best AI Video Formula for Animation".
